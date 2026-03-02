@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fefeff;
+        }
+
+        header {
+            background: #54beb7;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background: #5ac1be;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #4d71c1;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .about, .projects, .contact {
+            background: rgb(67, 188, 188);
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .projects-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            background: #eeeeee;
+            width: 250px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+            background: #00adb5;
+            color: white;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #00adb5;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #007b80;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Gobinath.M</h1>
+    <p>Web Developer | Designer | Student |Let's update student Ambassador|</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! 
+            I'm Gopi Manivel, a passionate and motivated student with a strong interest in web development and programming.
+            I enjoy creating clean, responsive, and user-friendly websites using HTML and CSS.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>Ordered list and unorder list.</p>
+                <a href="list1.html" target="_blank"><button>View Project</button></a>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>Forms using HTML .</p>
+                <a href="p2s1.html" target="_blank"><button>View Project</button></a>
+            </div>
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>Application form</p>
+                <a href="project3.html" target="_blank"><button>View Project</button></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact" style="background-color: rgb(74, 203, 203);">
+        <h2>Contact Me</h2>
+        <a href="https://www.linkedin.com/in/gopinath-manivel-799639377/"target="_blank"><button>Linkdin</button></a> <br>
+        <a href="https://mail.google.com/mail/u/0/"target="_blank"><button>Gmail</button></a> <br>
+        <a href="https://www.instagram.com/ash___lee___47?igsh=MW96bXdxdHdrM215dQ=="target="_blank"><button>Instagram</button></a> <br>
+        
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 | All Rights Reserved </p>
+
+</footer>
+
+</body>
+</html>
